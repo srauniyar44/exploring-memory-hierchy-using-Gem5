@@ -1,0 +1,6 @@
+===== out_base =====
+board.cache_hierarchy.l1dcaches.overallHits::total   2463
+board.cache_hierarchy.l1dcaches.overallMisses::total 160
+board.cache_hierarchy.l1dcaches.overallMissRate::total 0.060999
+board.cache_hierarchy.l1dcaches.demandAvgMissLatency::total 50566.05
+Global frequency set at 1000000000000 ticks per second
